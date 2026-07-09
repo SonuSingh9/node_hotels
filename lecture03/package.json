@@ -1,0 +1,12 @@
+{
+    "name": "lecture03",
+    "version": "1.0.0",
+    "main": "app.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "express": "^5.2.1",
+        "prompt-sync": "^4.2.0"
+    }
+}
