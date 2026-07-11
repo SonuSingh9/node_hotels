@@ -2,6 +2,7 @@ const express = require('express');
 const app = express();
 const db = require('./db')
 const person = require('./models/person')
+require('dotenv').config();
 
 
 const bodyParser = require('body-parser');
@@ -18,6 +19,12 @@ app.get('/', (req, res)=>{
 app.use('/person', personRoutes);
 
 app.use('/menu', menuRoutes);
+
+const port = process.env.PORT || 3000;
+
+app.listen(port, () => {
+    console.log('Listing on Port 3000')
+})
 
 
 
